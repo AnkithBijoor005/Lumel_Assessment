@@ -1,0 +1,8 @@
+C:\Users\shami\Desktop\Ankith Lumel Assessment\ServerMaintenanceScheduler\ServerMaintenanceScheduler\bin\Debug\ServerMaintenanceScheduler.exe.config
+C:\Users\shami\Desktop\Ankith Lumel Assessment\ServerMaintenanceScheduler\ServerMaintenanceScheduler\bin\Debug\ServerMaintenanceScheduler.exe
+C:\Users\shami\Desktop\Ankith Lumel Assessment\ServerMaintenanceScheduler\ServerMaintenanceScheduler\bin\Debug\ServerMaintenanceScheduler.pdb
+C:\Users\shami\Desktop\Ankith Lumel Assessment\ServerMaintenanceScheduler\ServerMaintenanceScheduler\obj\Debug\ServerMaintenanceScheduler.csproj.AssemblyReference.cache
+C:\Users\shami\Desktop\Ankith Lumel Assessment\ServerMaintenanceScheduler\ServerMaintenanceScheduler\obj\Debug\ServerMaintenanceScheduler.csproj.SuggestedBindingRedirects.cache
+C:\Users\shami\Desktop\Ankith Lumel Assessment\ServerMaintenanceScheduler\ServerMaintenanceScheduler\obj\Debug\ServerMaintenanceScheduler.csproj.CoreCompileInputs.cache
+C:\Users\shami\Desktop\Ankith Lumel Assessment\ServerMaintenanceScheduler\ServerMaintenanceScheduler\obj\Debug\ServerMaintenanceScheduler.exe
+C:\Users\shami\Desktop\Ankith Lumel Assessment\ServerMaintenanceScheduler\ServerMaintenanceScheduler\obj\Debug\ServerMaintenanceScheduler.pdb
